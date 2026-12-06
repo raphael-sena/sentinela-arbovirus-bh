@@ -103,3 +103,10 @@ def test_acessibilidade_axe(page, site):
     page.wait_for_selector("#metricas td")
     violacoes += Axe().run(page).response["violations"]
     assert [(v["id"], v["nodes"][0]["html"][:90]) for v in violacoes] == []
+
+
+@pytest.mark.parametrize("base,origem", [(RESERVA["versao_base"], "modelo"), ("antiga", "reserva")])
+def test_api_desatualizada_so_perde_se_a_base_mudou(page, site, base, origem):
+    resposta = RESERVA | {"origem": "modelo", "versao_base": base, "atualizado_em": "2020-01-01T00:00:00+00:00"}
+    abrir(page, site, api=lambda r: r.fulfill(json=resposta, headers={"Access-Control-Allow-Origin": "*"}))
+    page.wait_for_selector(f'#origem[data-origem="{origem}"]')

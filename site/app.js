@@ -66,7 +66,7 @@ function mostrar(dados) {
   $("orientacoes").innerHTML = `<ul>${ORIENTACOES[pior].map((t) => `<li>${t}</li>`).join("")}</ul>`;
   grafico(dados.historico);
   $("proveniencia").innerHTML = `<p>SE é a semana epidemiológica, a contagem usada pela vigilância em saúde. Fonte: ${dados.fonte}. Dado mais recente: ${dados.dado_mais_recente.se}. Atualizado em ${new Date(dados.atualizado_em).toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", dateStyle: "short", timeStyle: "short" })}.</p>
-    <p>Modelo ${dados.versao_modelo}, base ${dados.versao_base}. <span id="origem" data-origem="${dados.origem}">${dados.origem === "modelo" ? "Calculado agora pelo modelo na nuvem." : "Previsão salva, porque o modelo na nuvem ainda não respondeu."}</span></p>`;
+    <p>Modelo ${dados.versao_modelo}, base ${dados.versao_base}. <span id="origem" data-origem="${dados.origem}">${dados.origem === "modelo" ? "Calculado agora pelo modelo na nuvem." : "Previsão salva na última atualização dos dados."}</span></p>`;
   $("detalhes").hidden = false;
 }
 

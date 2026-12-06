@@ -25,5 +25,6 @@ export function escolher(dados, hoje) {
 // A API vence, a não ser que esteja com dados mais antigos que a previsão salva.
 export function maisNova(api, reserva) {
   if (!api || !reserva) return api || reserva;
+  if (api.versao_base === reserva.versao_base && api.versao_modelo === reserva.versao_modelo) return api;
   return Date.parse(api.atualizado_em) >= Date.parse(reserva.atualizado_em) ? api : reserva;
 }

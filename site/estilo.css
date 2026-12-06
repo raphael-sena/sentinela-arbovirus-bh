@@ -37,3 +37,4 @@ footer{margin-top:3rem;padding-block:1.25rem 2.5rem;border-top:1px solid var(--l
 @media(min-width:44rem){.semanas{grid-template-columns:1.25fr 1fr}.semana{padding:1.6rem 1.75rem}.colunas{grid-template-columns:1fr 1fr;gap:3rem}}
 .se{white-space:nowrap}
 @media(max-width:43.99rem){#grafico text{font-size:23px}#grafico svg{margin-top:1rem}}
+main{min-height:100vh}

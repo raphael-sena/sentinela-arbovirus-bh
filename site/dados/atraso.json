@@ -1,0 +1,79 @@
+{
+ "desvios_log": [
+  0.057,
+  0.072,
+  0.088,
+  0.133,
+  0.289,
+  0.496
+ ],
+ "repeticoes": 30,
+ "horizontes": {
+  "1": {
+   "modelo": {
+    "semanas": 4710,
+    "macro_f1": 0.774,
+    "acuracia": 0.792,
+    "recall": {
+     "Baixo": 0.826,
+     "Médio": 0.621,
+     "Alto": 0.905
+    }
+   },
+   "regra": {
+    "semanas": 4710,
+    "macro_f1": 0.775,
+    "acuracia": 0.789,
+    "recall": {
+     "Baixo": 0.809,
+     "Médio": 0.635,
+     "Alto": 0.915
+    }
+   }
+  },
+  "2": {
+   "modelo": {
+    "semanas": 4710,
+    "macro_f1": 0.75,
+    "acuracia": 0.77,
+    "recall": {
+     "Baixo": 0.814,
+     "Médio": 0.598,
+     "Alto": 0.861
+    }
+   },
+   "regra": {
+    "semanas": 4710,
+    "macro_f1": 0.741,
+    "acuracia": 0.758,
+    "recall": {
+     "Baixo": 0.786,
+     "Médio": 0.6,
+     "Alto": 0.869
+    }
+   }
+  },
+  "3": {
+   "modelo": {
+    "semanas": 4710,
+    "macro_f1": 0.714,
+    "acuracia": 0.741,
+    "recall": {
+     "Baixo": 0.806,
+     "Médio": 0.537,
+     "Alto": 0.822
+    }
+   },
+   "regra": {
+    "semanas": 4710,
+    "macro_f1": 0.69,
+    "acuracia": 0.71,
+    "recall": {
+     "Baixo": 0.751,
+     "Médio": 0.522,
+     "Alto": 0.826
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Sentinela Arbovírus BH: risco de dengue, chikungunya e zika</title>
+<meta name="description" content="Risco de dengue, chikungunya e zika em Belo Horizonte nesta semana e na próxima.">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<aside class="aviso" id="aviso-limite" aria-label="Aviso importante"><strong>Este site não faz diagnóstico.</strong> Ele estima o risco da cidade e não substitui a vigilância nem o atendimento de saúde.</aside>
+<header class="topo">
+  <a class="marca" href="./">Sentinela Arbovírus <span>BH</span></a>
+  <nav aria-label="Principal"><a href="metodologia.html">Como funciona</a></nav>
+</header>
+<main>
+  <h1>Risco de dengue, chikungunya e zika em Belo Horizonte</h1>
+  <p class="nota" id="defasagem" role="status" hidden></p>
+  <div id="resultado" aria-live="polite" aria-busy="true"><p class="carregando">Carregando a previsão…</p></div>
+  <noscript><p class="nota">Ative o JavaScript para ver a previsão.</p></noscript>
+
+  <div id="detalhes" hidden>
+    <p class="abrangencia"><strong>E no meu bairro?</strong> O resultado vale para a cidade inteira. Ainda não há dados abertos semanais por bairro, e o risco perto de você pode ser diferente.</p>
+    <div class="colunas">
+      <section aria-labelledby="t-fatores"><h2 id="t-fatores">O que pesou no resultado</h2><div id="fatores"></div></section>
+      <section aria-labelledby="t-fazer"><h2 id="t-fazer">O que fazer agora</h2><div id="orientacoes"></div></section>
+    </div>
+    <section class="alarme" aria-labelledby="t-alarme">
+      <h2 id="t-alarme">Está com febre ou dor no corpo?</h2>
+      <p>Procure uma unidade de saúde, beba bastante água e não tome aspirina (AAS) nem anti-inflamatórios, como ibuprofeno, sem orientação médica.</p>
+      <p><strong>Vá à emergência ou ligue 192</strong> se houver dor forte na barriga, vômitos que não param, sangramento, tontura ou muita sonolência.</p>
+      <p><a href="https://www.gov.br/saude/pt-br/assuntos/saude-de-a-a-z/d/dengue">Orientações do Ministério da Saúde</a></p>
+    </section>
+    <section aria-labelledby="t-hist">
+      <h2 id="t-hist">Casos por 100 mil habitantes nas últimas 12 semanas</h2>
+      <div id="grafico"></div>
+      <p class="legenda"><span class="amostra"></span> Contagem quase completa <span class="amostra estimado"></span> Estimativa, ainda pode mudar</p>
+      <details><summary>Ver os números em tabela</summary><div class="rolavel" tabindex="0" role="region" aria-label="Tabela de casos por semana"><table id="tabela"></table></div></details>
+    </section>
+  </div>
+</main>
+<footer><div id="proveniencia"></div><p><a href="metodologia.html">Metodologia, limitações e métricas do modelo</a></p><p>Trabalho acadêmico de Lucas Cerqueira Azevedo e Raphael Sena Augusto de Brito, PUC Minas, 2026. Não é um canal oficial da Prefeitura.</p></footer>
+<script src="config.js"></script>
+<script type="module" src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,66 @@
+name: Testar e publicar
+on:
+  push: { branches: [main] }
+  pull_request:
+  workflow_dispatch:
+  schedule:
+    - cron: "0 15 * * 2-4"  # terça a quinta, 12h em Brasília: o InfoDengue atualiza no início da semana
+    - cron: "0 16 1 * *"    # dia 1º: retreino mensal
+permissions: { contents: read }
+concurrency: { group: "publicar-${{ github.ref }}" }
+jobs:
+  testar:
+    runs-on: ubuntu-latest
+    permissions: { contents: write }
+    timeout-minutes: 60
+    outputs: { commit: "${{ steps.commit.outputs.sha }}" }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --frozen
+      - run: uv run playwright install --with-deps chromium firefox webkit
+      - name: Coletar e prever
+        if: github.event_name == 'schedule' || github.event_name == 'workflow_dispatch'
+        run: uv run python -m sentinela.pipeline coletar ${{ github.event.schedule == '0 16 1 * *' && 'treinar' || '' }} publicar
+      - run: uv run pytest -q --browser chromium --browser firefox --browser webkit
+      - name: Salvar dados novos
+        id: commit
+        run: |
+          if [ "${{ github.event_name }}" = schedule ] || [ "${{ github.event_name }}" = workflow_dispatch ]; then
+            git config user.name "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add data modelos site/dados
+            git diff --cached --quiet || { git commit -m "Atualiza dados e previsão"; git push; }
+          fi
+          echo "sha=$(git rev-parse HEAD)" >> "$GITHUB_OUTPUT"
+  site:
+    needs: testar
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions: { contents: read, pages: write, id-token: write }
+    environment: { name: github-pages, url: "${{ steps.pages.outputs.page_url }}" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ needs.testar.outputs.commit }}" }
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with: { path: site }
+      - id: pages
+        uses: actions/deploy-pages@v4
+  imagem:
+    needs: testar
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request'
+    runs-on: ubuntu-latest
+    permissions: { contents: read, packages: write }
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ needs.testar.outputs.commit }}" }
+      - uses: docker/login-action@v3
+        with: { registry: ghcr.io, username: "${{ github.actor }}", password: "${{ github.token }}" }
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          push: true
+          tags: |
+            ghcr.io/${{ github.repository }}:latest
+            ghcr.io/${{ github.repository }}:${{ needs.testar.outputs.commit }}

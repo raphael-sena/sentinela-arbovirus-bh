@@ -1,0 +1,6 @@
+.venv
+.git
+node_modules
+data
+site
+tests

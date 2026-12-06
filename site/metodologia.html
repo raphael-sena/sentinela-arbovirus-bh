@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Como funciona o Sentinela Arbovírus BH</title>
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<aside class="aviso" id="aviso-limite" aria-label="Aviso importante"><strong>Este site não faz diagnóstico.</strong> Ele estima o risco da cidade e não substitui a vigilância nem o atendimento de saúde.</aside>
+<header class="topo"><a class="marca" href="./">Sentinela Arbovírus <span>BH</span></a><nav aria-label="Principal"><a href="./">Ver o risco</a></nav></header>
+<main class="texto">
+<h1>Como funciona</h1>
+<section><h2>O que significam as faixas</h2>
+<ul><li><strong>Baixo:</strong> menos de 25 casos por 100 mil habitantes na semana.</li><li><strong>Médio:</strong> de 25 a menos de 75.</li><li><strong>Alto:</strong> 75 ou mais.</li></ul>
+<p>Os limites são a quarta parte dos valores de 100 e 300 casos por 100 mil habitantes, usados pelo Ministério da Saúde para incidência acumulada. A adaptação para uma semana é nossa.</p></section>
+<section><h2>De onde vêm os dados</h2>
+<p>Os casos, a temperatura e a umidade vêm do <a href="https://info.dengue.mat.br/">InfoDengue</a>, e a chuva vem do <a href="https://open-meteo.com/">Open-Meteo</a>. São dados abertos e somados por cidade: nenhum dado de paciente é usado. Somamos dengue, chikungunya e zika (a série de zika termina no início de 2024).</p></section>
+<section><h2>Como o modelo prevê</h2>
+<p>Um modelo de árvores de decisão (LightGBM) aprendeu, com dados desde 2010, como os casos crescem ou caem conforme a tendência recente, a época do ano e o clima. Ele estima os casos de uma a três semanas à frente, e o número vira uma faixa. A confiança é alta quando a faixa indicada tem pelo menos 80% de chance, segundo os erros passados do modelo.</p></section>
+<section><h2>Limitações</h2>
+<ul><li>O resultado vale para Belo Horizonte inteira, não para um bairro.</li>
+<li>Os casos das últimas semanas são estimativas, porque as notificações demoram a chegar. Em uma simulação desse efeito, o modelo ficou quase empatado com a regra de repetir a última faixa.</li>
+<li>O modelo não conhece fatos novos, como a chegada de outro sorotipo, a vacinação ou mutirões de limpeza.</li>
+<li>Os fatores mostram o que pesou no cálculo, não a causa dos casos.</li>
+<li>As orientações seguem recomendações gerais de prevenção e não foram revisadas por um profissional de saúde.</li></ul></section>
+<section><h2>Desempenho do modelo</h2>
+<p>Teste com 2023 a 2025, anos que não participaram da escolha do modelo. A regra simples repete a faixa da última semana com dados. Quanto mais perto de 1, melhor.</p>
+<div class="rolavel" tabindex="0" role="region" aria-label="Tabela de desempenho"><table id="metricas"></table></div>
+<p id="status"></p></section>
+</main>
+<footer><p>Trabalho acadêmico de Lucas Cerqueira Azevedo e Raphael Sena Augusto de Brito, PUC Minas, 2026. Não é um canal oficial da Prefeitura.</p></footer>
+<script type="module">
+const [m, p, ruido] = await Promise.all(["metricas", "previsao", "atraso"].map((n) => fetch(`dados/${n}.json`, { cache: "no-cache" }).then((r) => r.json())));
+const f = (n) => n.toLocaleString("pt-BR", { minimumFractionDigits: 2, maximumFractionDigits: 2 });
+const data = (d) => new Date(d).toLocaleString("pt-BR", { timeZone: "America/Sao_Paulo", dateStyle: "short", timeStyle: "short" });
+document.getElementById("metricas").innerHTML = `<thead><tr><th>Semanas à frente</th><th>Macro-F1 do modelo</th><th>Macro-F1 da regra simples</th><th>Semanas de risco Alto acertadas</th><th>Macro-F1 do modelo com dados recentes estimados</th><th>Regra simples, mesma simulação</th></tr></thead><tbody>${Object.entries(m.metricas).map(([h, x]) => `<tr><td>${h}</td><td>${f(x.teste.modelo.macro_f1)}</td><td>${f(x.teste.regra.macro_f1)}</td><td>${Math.round(x.teste.modelo.recall.Alto * 100)}%</td><td>${f(ruido.horizontes[h].modelo.macro_f1)}</td><td>${f(ruido.horizontes[h].regra.macro_f1)}</td></tr>`).join("")}</tbody>`;
+document.getElementById("status").textContent = `Modelo ${m.versao}, treinado e avaliado em ${data(m.treinado_em)}. Última coleta: ${data(p.atualizado_em)}. Última previsão gerada: ${data(p.gerado_em)}.`;
+</script>
+</body>
+</html>

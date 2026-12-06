@@ -1,0 +1,423 @@
+{
+  "versao": "2026.12.06-f3e8fd7",
+  "treinado_em": "2026-12-06T16:52:37+00:00",
+  "treino_ate_se": 202641,
+  "macro_f1": 0.913,
+  "metricas": {
+    "1": {
+      "sigma": 0.2032,
+      "selecao": {
+        "modelo": {
+          "semanas": 521,
+          "macro_f1": 0.937,
+          "acuracia": 0.977,
+          "recall": {
+            "Baixo": 0.991,
+            "Médio": 0.872,
+            "Alto": 0.946
+          }
+        },
+        "regra": {
+          "semanas": 521,
+          "macro_f1": 0.849,
+          "acuracia": 0.946,
+          "recall": {
+            "Baixo": 0.977,
+            "Médio": 0.641,
+            "Alto": 0.929
+          }
+        }
+      },
+      "teste": {
+        "modelo": {
+          "semanas": 157,
+          "macro_f1": 0.964,
+          "acuracia": 0.968,
+          "recall": {
+            "Baixo": 0.975,
+            "Médio": 0.975,
+            "Alto": 0.944
+          }
+        },
+        "regra": {
+          "semanas": 157,
+          "macro_f1": 0.915,
+          "acuracia": 0.924,
+          "recall": {
+            "Baixo": 0.951,
+            "Médio": 0.85,
+            "Alto": 0.944
+          }
+        }
+      },
+      "teste_por_ano": {
+        "2023": {
+          "modelo": {
+            "semanas": 53,
+            "macro_f1": 0.927,
+            "acuracia": 0.943,
+            "recall": {
+              "Baixo": 1.0,
+              "Médio": 0.909,
+              "Alto": 0.867
+            }
+          },
+          "regra": {
+            "semanas": 53,
+            "macro_f1": 0.856,
+            "acuracia": 0.887,
+            "recall": {
+              "Baixo": 0.963,
+              "Médio": 0.727,
+              "Alto": 0.867
+            }
+          }
+        },
+        "2024": {
+          "modelo": {
+            "semanas": 52,
+            "macro_f1": 0.976,
+            "acuracia": 0.981,
+            "recall": {
+              "Baixo": 0.952,
+              "Médio": 1.0,
+              "Alto": 1.0
+            }
+          },
+          "regra": {
+            "semanas": 52,
+            "macro_f1": 0.873,
+            "acuracia": 0.904,
+            "recall": {
+              "Baixo": 0.905,
+              "Médio": 0.7,
+              "Alto": 1.0
+            }
+          }
+        },
+        "2025": {
+          "modelo": {
+            "semanas": 52,
+            "macro_f1": 0.979,
+            "acuracia": 0.981,
+            "recall": {
+              "Baixo": 0.97,
+              "Médio": 1.0,
+              "Alto": null
+            }
+          },
+          "regra": {
+            "semanas": 52,
+            "macro_f1": 0.979,
+            "acuracia": 0.981,
+            "recall": {
+              "Baixo": 0.97,
+              "Médio": 1.0,
+              "Alto": null
+            }
+          }
+        }
+      },
+      "matriz_teste": [
+        [
+          79,
+          2,
+          0
+        ],
+        [
+          1,
+          39,
+          0
+        ],
+        [
+          0,
+          2,
+          34
+        ]
+      ],
+      "confianca": {
+        "acerto_alta": 0.979,
+        "n_alta": 143,
+        "acerto_baixa": 0.857,
+        "n_baixa": 14
+      }
+    },
+    "2": {
+      "sigma": 0.2919,
+      "selecao": {
+        "modelo": {
+          "semanas": 521,
+          "macro_f1": 0.818,
+          "acuracia": 0.933,
+          "recall": {
+            "Baixo": 0.972,
+            "Médio": 0.641,
+            "Alto": 0.839
+          }
+        },
+        "regra": {
+          "semanas": 521,
+          "macro_f1": 0.735,
+          "acuracia": 0.908,
+          "recall": {
+            "Baixo": 0.962,
+            "Médio": 0.385,
+            "Alto": 0.857
+          }
+        }
+      },
+      "teste": {
+        "modelo": {
+          "semanas": 157,
+          "macro_f1": 0.918,
+          "acuracia": 0.924,
+          "recall": {
+            "Baixo": 0.938,
+            "Médio": 0.9,
+            "Alto": 0.917
+          }
+        },
+        "regra": {
+          "semanas": 157,
+          "macro_f1": 0.838,
+          "acuracia": 0.854,
+          "recall": {
+            "Baixo": 0.901,
+            "Médio": 0.725,
+            "Alto": 0.889
+          }
+        }
+      },
+      "teste_por_ano": {
+        "2023": {
+          "modelo": {
+            "semanas": 53,
+            "macro_f1": 0.873,
+            "acuracia": 0.887,
+            "recall": {
+              "Baixo": 0.926,
+              "Médio": 0.818,
+              "Alto": 0.867
+            }
+          },
+          "regra": {
+            "semanas": 53,
+            "macro_f1": 0.764,
+            "acuracia": 0.811,
+            "recall": {
+              "Baixo": 0.926,
+              "Médio": 0.545,
+              "Alto": 0.8
+            }
+          }
+        },
+        "2024": {
+          "modelo": {
+            "semanas": 52,
+            "macro_f1": 0.907,
+            "acuracia": 0.923,
+            "recall": {
+              "Baixo": 0.905,
+              "Médio": 0.9,
+              "Alto": 0.952
+            }
+          },
+          "regra": {
+            "semanas": 52,
+            "macro_f1": 0.753,
+            "acuracia": 0.808,
+            "recall": {
+              "Baixo": 0.81,
+              "Médio": 0.5,
+              "Alto": 0.952
+            }
+          }
+        },
+        "2025": {
+          "modelo": {
+            "semanas": 52,
+            "macro_f1": 0.644,
+            "acuracia": 0.962,
+            "recall": {
+              "Baixo": 0.97,
+              "Médio": 0.947,
+              "Alto": null
+            }
+          },
+          "regra": {
+            "semanas": 52,
+            "macro_f1": 0.938,
+            "acuracia": 0.942,
+            "recall": {
+              "Baixo": 0.939,
+              "Médio": 0.947,
+              "Alto": null
+            }
+          }
+        }
+      },
+      "matriz_teste": [
+        [
+          76,
+          5,
+          0
+        ],
+        [
+          3,
+          36,
+          1
+        ],
+        [
+          1,
+          2,
+          33
+        ]
+      ],
+      "confianca": {
+        "acerto_alta": 0.975,
+        "n_alta": 120,
+        "acerto_baixa": 0.757,
+        "n_baixa": 37
+      }
+    },
+    "3": {
+      "sigma": 0.3591,
+      "selecao": {
+        "modelo": {
+          "semanas": 521,
+          "macro_f1": 0.816,
+          "acuracia": 0.931,
+          "recall": {
+            "Baixo": 0.972,
+            "Médio": 0.641,
+            "Alto": 0.821
+          }
+        },
+        "regra": {
+          "semanas": 521,
+          "macro_f1": 0.648,
+          "acuracia": 0.879,
+          "recall": {
+            "Baixo": 0.953,
+            "Médio": 0.205,
+            "Alto": 0.786
+          }
+        }
+      },
+      "teste": {
+        "modelo": {
+          "semanas": 157,
+          "macro_f1": 0.857,
+          "acuracia": 0.873,
+          "recall": {
+            "Baixo": 0.926,
+            "Médio": 0.8,
+            "Alto": 0.833
+          }
+        },
+        "regra": {
+          "semanas": 157,
+          "macro_f1": 0.774,
+          "acuracia": 0.796,
+          "recall": {
+            "Baixo": 0.864,
+            "Médio": 0.625,
+            "Alto": 0.833
+          }
+        }
+      },
+      "teste_por_ano": {
+        "2023": {
+          "modelo": {
+            "semanas": 53,
+            "macro_f1": 0.798,
+            "acuracia": 0.83,
+            "recall": {
+              "Baixo": 0.926,
+              "Médio": 0.727,
+              "Alto": 0.733
+            }
+          },
+          "regra": {
+            "semanas": 53,
+            "macro_f1": 0.666,
+            "acuracia": 0.736,
+            "recall": {
+              "Baixo": 0.889,
+              "Médio": 0.364,
+              "Alto": 0.733
+            }
+          }
+        },
+        "2024": {
+          "modelo": {
+            "semanas": 52,
+            "macro_f1": 0.833,
+            "acuracia": 0.865,
+            "recall": {
+              "Baixo": 0.905,
+              "Médio": 0.7,
+              "Alto": 0.905
+            }
+          },
+          "regra": {
+            "semanas": 52,
+            "macro_f1": 0.688,
+            "acuracia": 0.75,
+            "recall": {
+              "Baixo": 0.762,
+              "Médio": 0.4,
+              "Alto": 0.905
+            }
+          }
+        },
+        "2025": {
+          "modelo": {
+            "semanas": 52,
+            "macro_f1": 0.621,
+            "acuracia": 0.923,
+            "recall": {
+              "Baixo": 0.939,
+              "Médio": 0.895,
+              "Alto": null
+            }
+          },
+          "regra": {
+            "semanas": 52,
+            "macro_f1": 0.897,
+            "acuracia": 0.904,
+            "recall": {
+              "Baixo": 0.909,
+              "Médio": 0.895,
+              "Alto": null
+            }
+          }
+        }
+      },
+      "matriz_teste": [
+        [
+          75,
+          6,
+          0
+        ],
+        [
+          6,
+          32,
+          2
+        ],
+        [
+          0,
+          6,
+          30
+        ]
+      ],
+      "confianca": {
+        "acerto_alta": 0.962,
+        "n_alta": 106,
+        "acerto_baixa": 0.686,
+        "n_baixa": 51
+      }
+    }
+  },
+  "promovido": true
+}

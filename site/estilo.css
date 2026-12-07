@@ -19,6 +19,7 @@ p{max-width:65ch}
 .nivel{flex:none;width:1em;height:.85em}.nivel path{stroke:var(--c);stroke-width:6;stroke-linecap:round}.nivel .vazio{opacity:.22}
 .semana .confianca{margin:0;font-size:.9375rem}
 .baixo{--c:var(--baixo);--f:var(--baixo-f)}.medio{--c:var(--medio);--f:var(--medio-f)}.alto{--c:var(--alto);--f:var(--alto-f)}
+.baixo-nao-zero{margin:1.25rem 0 0}
 .abrangencia{margin:1.25rem 0 2.25rem}
 .colunas{display:grid;gap:2rem;margin-bottom:2.25rem}
 ul{padding-left:1.15rem;margin:0}li{margin-bottom:.5rem}.efeito{display:block;color:var(--suave);font-size:.9375rem}

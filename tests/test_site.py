@@ -45,6 +45,8 @@ def test_tu01_tu02_resultado_completo_sem_login(page, site):
         texto = cartoes.nth(i).inner_text()
         assert titulo in texto and RESERVA["previsoes"][i]["risco"] in texto and "Confiança" in texto
         assert RESERVA["previsoes"][i]["se"] in texto
+    tem_baixo = "Baixo" in [p["risco"] for p in RESERVA["previsoes"][:2]]
+    assert ("Risco baixo não é risco zero" in page.locator("#resultado").inner_text()) == tem_baixo
     assert 2 <= page.locator("#fatores li").count() <= 3
     assert page.locator("#orientacoes li").count() >= 3
     assert page.locator("#grafico g[data-i]").count() == 12

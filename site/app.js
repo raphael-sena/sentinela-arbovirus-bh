@@ -7,6 +7,8 @@ const ORIENTACOES = {
   Médio: ["Procure água parada duas vezes por semana, inclusive em ralos e atrás da geladeira.", "Use repelente durante o dia, principalmente no começo da manhã e no fim da tarde.", "Combine a limpeza com os vizinhos e avise a Prefeitura, pelo 156, sobre focos em lotes vagos."],
   Alto: ["Elimine hoje qualquer água parada e confira de novo a cada dois dias.", "Use repelente todos os dias, com roupas compridas e telas ou mosquiteiros quando puder.", "Redobre o cuidado com bebês, gestantes, idosos e pessoas com doenças crônicas.", "Ao primeiro sinal de febre, procure uma unidade de saúde."],
 };
+// Ajuste do TU-06: um participante entendeu risco baixo como "não vou pegar dengue".
+const BAIXO = '<p class="baixo-nao-zero"><strong>Risco baixo não é risco zero.</strong> Ainda é possível pegar dengue, chikungunya ou zika. Continue se prevenindo.</p>';
 const EFEITO = { base: "Ponto de partida da previsão", aumenta: "Puxou a previsão para cima", reduz: "Puxou a previsão para baixo" };
 const dia = (iso, opcoes = { day: "numeric", month: "long" }) => new Date(iso).toLocaleDateString("pt-BR", { timeZone: "UTC", ...opcoes });
 const periodo = (inicio) => {
@@ -54,7 +56,7 @@ function grafico(historico) {
 function mostrar(dados) {
   const { atual, proxima, atraso, vencida } = escolher(dados, hojeEmBH());
   const resultado = $("resultado");
-  resultado.innerHTML = `<div class="semanas">${cartao(atual, vencida ? "Previsão antiga" : "Esta semana")}${cartao(proxima, vencida ? "Previsão antiga" : "Próxima semana (previsão)")}</div>`;
+  resultado.innerHTML = `<div class="semanas">${cartao(atual, vencida ? "Previsão antiga" : "Esta semana")}${cartao(proxima, vencida ? "Previsão antiga" : "Próxima semana (previsão)")}</div>${!vencida && [atual, proxima].some((p) => p.risco === "Baixo") ? BAIXO : ""}`;
   resultado.setAttribute("aria-busy", "false");
   const recente = `Dado mais recente: ${dados.dado_mais_recente.se} (${periodo(dados.dado_mais_recente.inicio)}).`;
   $("defasagem").hidden = atraso < 2;

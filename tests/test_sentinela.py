@@ -122,6 +122,8 @@ def test_ti06_api_igual_ao_json_de_reserva():
 
 def test_api_unidade_desconhecida_e_saude():
     cliente = TestClient(api.app)
+    for rota in ("/saude", "/docs", "/previsao/outra"):
+        assert "max-age=31536000" in cliente.get(rota).headers["Strict-Transport-Security"]
     assert cliente.get("/previsao/contagem").status_code == 404
     assert cliente.get("/saude").json()["ok"]
 

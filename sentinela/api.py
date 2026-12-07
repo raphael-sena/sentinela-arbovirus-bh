@@ -64,6 +64,13 @@ app.add_middleware(CORSMiddleware, allow_methods=["GET"],
                    allow_origins=os.getenv("ORIGENS", "http://localhost:8080").split(","))
 
 
+@app.middleware("http")
+async def hsts(pedido, seguir):
+    resposta = await seguir(pedido)
+    resposta.headers["Strict-Transport-Security"] = "max-age=31536000"
+    return resposta
+
+
 @app.get("/saude")
 def saude():
     return {"ok": True, "versao_modelo": ESTADO["modelo"]["ficha"]["versao"]}

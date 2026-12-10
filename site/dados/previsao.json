@@ -6,39 +6,39 @@
   "inicio": "2026-11-22",
   "se": "SE 47/2026"
  },
- "atualizado_em": "2026-12-09T01:11:16+00:00",
+ "atualizado_em": "2026-12-10T05:30:23+00:00",
  "versao_modelo": "2026.12.06-f3e8fd7",
- "versao_base": "b2a9b77",
+ "versao_base": "ec941f2",
  "previsoes": [
   {
    "horizonte": 1,
    "inicio": "2026-11-29",
    "se": "SE 48/2026",
-   "risco": "Baixo",
-   "incidencia": 10.5,
+   "risco": "Médio",
+   "incidencia": 37.4,
    "probabilidades": {
-    "Baixo": 0.936,
-    "Médio": 0.064,
-    "Alto": 0.0
+    "Baixo": 0.161,
+    "Médio": 0.798,
+    "Alto": 0.041
    },
-   "confianca": "alta",
+   "confianca": "baixa",
    "fatores": [
     {
      "grupo": "casos",
-     "texto": "Cerca de 10 casos por 100 mil habitantes na última semana com dados",
+     "texto": "Cerca de 34 casos por 100 mil habitantes na última semana com dados",
      "efeito": "base"
     },
     {
      "grupo": "umidade",
-     "texto": "Umidade média de 83% nas últimas quatro semanas",
+     "texto": "Umidade média de 82% nas últimas quatro semanas",
      "efeito": "aumenta",
-     "shap": 0.0469
+     "shap": 0.0507
     },
     {
      "grupo": "chuva",
      "texto": "273 mm de chuva nas últimas quatro semanas",
      "efeito": "aumenta",
-     "shap": 0.0371
+     "shap": 0.0295
     }
    ]
   },
@@ -46,31 +46,31 @@
    "horizonte": 2,
    "inicio": "2026-12-06",
    "se": "SE 49/2026",
-   "risco": "Baixo",
-   "incidencia": 10.5,
+   "risco": "Médio",
+   "incidencia": 37.3,
    "probabilidades": {
-    "Baixo": 0.921,
-    "Médio": 0.079,
-    "Alto": 0.001
+    "Baixo": 0.193,
+    "Médio": 0.745,
+    "Alto": 0.062
    },
-   "confianca": "alta",
+   "confianca": "baixa",
    "fatores": [
     {
      "grupo": "casos",
-     "texto": "Cerca de 10 casos por 100 mil habitantes na última semana com dados",
+     "texto": "Cerca de 34 casos por 100 mil habitantes na última semana com dados",
      "efeito": "base"
     },
     {
-     "grupo": "chuva",
-     "texto": "273 mm de chuva nas últimas quatro semanas",
-     "efeito": "aumenta",
-     "shap": 0.0409
+     "grupo": "temperatura",
+     "texto": "Temperatura média de 22 °C nas últimas quatro semanas",
+     "efeito": "reduz",
+     "shap": -0.0495
     },
     {
      "grupo": "epoca",
      "texto": "Época do ano",
      "efeito": "aumenta",
-     "shap": 0.0385
+     "shap": 0.0457
     }
    ]
   },
@@ -78,31 +78,31 @@
    "horizonte": 3,
    "inicio": "2026-12-13",
    "se": "SE 50/2026",
-   "risco": "Baixo",
-   "incidencia": 11.2,
+   "risco": "Médio",
+   "incidencia": 42.6,
    "probabilidades": {
-    "Baixo": 0.892,
-    "Médio": 0.107,
-    "Alto": 0.001
+    "Baixo": 0.147,
+    "Médio": 0.724,
+    "Alto": 0.129
    },
-   "confianca": "alta",
+   "confianca": "baixa",
    "fatores": [
     {
      "grupo": "casos",
-     "texto": "Cerca de 10 casos por 100 mil habitantes na última semana com dados",
+     "texto": "Cerca de 34 casos por 100 mil habitantes na última semana com dados",
      "efeito": "base"
     },
     {
      "grupo": "epoca",
      "texto": "Época do ano",
      "efeito": "aumenta",
-     "shap": 0.1197
+     "shap": 0.1185
     },
     {
      "grupo": "temperatura",
      "texto": "Temperatura média de 22 °C nas últimas quatro semanas",
      "efeito": "reduz",
-     "shap": -0.0614
+     "shap": -0.0835
     }
    ]
   }
@@ -119,92 +119,92 @@
   {
    "inicio": "2026-09-13",
    "se": "SE 37/2026",
-   "casos": 286,
-   "incidencia": 12.0,
+   "casos": 289,
+   "incidencia": 12.1,
    "risco": "Baixo",
    "estimado": false
   },
   {
    "inicio": "2026-09-20",
    "se": "SE 38/2026",
-   "casos": 280,
-   "incidencia": 11.7,
+   "casos": 283,
+   "incidencia": 11.8,
    "risco": "Baixo",
    "estimado": false
   },
   {
    "inicio": "2026-09-27",
    "se": "SE 39/2026",
-   "casos": 310,
-   "incidencia": 13.0,
+   "casos": 319,
+   "incidencia": 13.3,
    "risco": "Baixo",
    "estimado": false
   },
   {
    "inicio": "2026-10-04",
    "se": "SE 40/2026",
-   "casos": 257,
-   "incidencia": 10.7,
+   "casos": 260,
+   "incidencia": 10.9,
    "risco": "Baixo",
    "estimado": false
   },
   {
    "inicio": "2026-10-11",
    "se": "SE 41/2026",
-   "casos": 332,
-   "incidencia": 13.9,
+   "casos": 352,
+   "incidencia": 14.7,
    "risco": "Baixo",
    "estimado": false
   },
   {
    "inicio": "2026-10-18",
    "se": "SE 42/2026",
-   "casos": 330,
-   "incidencia": 13.8,
-   "risco": "Baixo",
-   "estimado": true
-  },
-  {
-   "inicio": "2026-10-25",
-   "se": "SE 43/2026",
-   "casos": 312,
-   "incidencia": 13.0,
-   "risco": "Baixo",
-   "estimado": true
-  },
-  {
-   "inicio": "2026-11-01",
-   "se": "SE 44/2026",
-   "casos": 384,
-   "incidencia": 16.0,
-   "risco": "Baixo",
-   "estimado": true
-  },
-  {
-   "inicio": "2026-11-08",
-   "se": "SE 45/2026",
    "casos": 348,
    "incidencia": 14.5,
    "risco": "Baixo",
    "estimado": true
   },
   {
+   "inicio": "2026-10-25",
+   "se": "SE 43/2026",
+   "casos": 359,
+   "incidencia": 15.0,
+   "risco": "Baixo",
+   "estimado": true
+  },
+  {
+   "inicio": "2026-11-01",
+   "se": "SE 44/2026",
+   "casos": 479,
+   "incidencia": 20.0,
+   "risco": "Baixo",
+   "estimado": true
+  },
+  {
+   "inicio": "2026-11-08",
+   "se": "SE 45/2026",
+   "casos": 538,
+   "incidencia": 22.5,
+   "risco": "Baixo",
+   "estimado": true
+  },
+  {
    "inicio": "2026-11-15",
    "se": "SE 46/2026",
-   "casos": 235,
-   "incidencia": 9.8,
-   "risco": "Baixo",
+   "casos": 644,
+   "incidencia": 26.9,
+   "risco": "Médio",
    "estimado": true
   },
   {
    "inicio": "2026-11-22",
    "se": "SE 47/2026",
-   "casos": 238,
-   "incidencia": 9.9,
-   "risco": "Baixo",
+   "casos": 813,
+   "incidencia": 34.0,
+   "risco": "Médio",
    "estimado": true
   }
  ],
  "origem": "reserva",
- "gerado_em": "2026-12-09T01:11:17+00:00"
+ "gerado_em": "2026-12-10T05:30:23+00:00"
 }

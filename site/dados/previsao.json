@@ -3,140 +3,132 @@
  "nome": "Belo Horizonte",
  "fonte": "InfoDengue (casos e clima) e Open-Meteo (chuva)",
  "dado_mais_recente": {
-  "inicio": "2026-11-22",
-  "se": "SE 47/2026"
+  "inicio": "2026-11-29",
+  "se": "SE 48/2026"
  },
- "atualizado_em": "2026-12-10T05:30:23+00:00",
+ "atualizado_em": "2026-12-11T07:28:56+00:00",
  "versao_modelo": "2026.12.06-f3e8fd7",
- "versao_base": "ec941f2",
+ "versao_base": "a7c9fd5",
  "previsoes": [
   {
    "horizonte": 1,
-   "inicio": "2026-11-29",
-   "se": "SE 48/2026",
+   "inicio": "2026-12-06",
+   "se": "SE 49/2026",
    "risco": "Médio",
-   "incidencia": 37.4,
+   "incidencia": 40.1,
    "probabilidades": {
-    "Baixo": 0.161,
-    "Médio": 0.798,
-    "Alto": 0.041
+    "Baixo": 0.138,
+    "Médio": 0.791,
+    "Alto": 0.072
    },
    "confianca": "baixa",
    "fatores": [
     {
      "grupo": "casos",
-     "texto": "Cerca de 34 casos por 100 mil habitantes na última semana com dados",
+     "texto": "Cerca de 41 casos por 100 mil habitantes na última semana com dados",
      "efeito": "base"
     },
     {
-     "grupo": "umidade",
-     "texto": "Umidade média de 82% nas últimas quatro semanas",
-     "efeito": "aumenta",
-     "shap": 0.0507
+     "grupo": "temperatura",
+     "texto": "Temperatura média de 22 °C nas últimas quatro semanas",
+     "efeito": "reduz",
+     "shap": -0.02
     },
     {
      "grupo": "chuva",
-     "texto": "273 mm de chuva nas últimas quatro semanas",
+     "texto": "252 mm de chuva nas últimas quatro semanas",
      "efeito": "aumenta",
-     "shap": 0.0295
+     "shap": 0.0122
     }
    ]
   },
   {
    "horizonte": 2,
-   "inicio": "2026-12-06",
-   "se": "SE 49/2026",
+   "inicio": "2026-12-13",
+   "se": "SE 50/2026",
    "risco": "Médio",
-   "incidencia": 37.3,
+   "incidencia": 45.3,
    "probabilidades": {
-    "Baixo": 0.193,
+    "Baixo": 0.109,
     "Médio": 0.745,
-    "Alto": 0.062
+    "Alto": 0.146
    },
    "confianca": "baixa",
    "fatores": [
     {
      "grupo": "casos",
-     "texto": "Cerca de 34 casos por 100 mil habitantes na última semana com dados",
+     "texto": "Cerca de 41 casos por 100 mil habitantes na última semana com dados",
      "efeito": "base"
-    },
-    {
-     "grupo": "temperatura",
-     "texto": "Temperatura média de 22 °C nas últimas quatro semanas",
-     "efeito": "reduz",
-     "shap": -0.0495
     },
     {
      "grupo": "epoca",
      "texto": "Época do ano",
      "efeito": "aumenta",
-     "shap": 0.0457
+     "shap": 0.0546
+    },
+    {
+     "grupo": "temperatura",
+     "texto": "Temperatura média de 22 °C nas últimas quatro semanas",
+     "efeito": "reduz",
+     "shap": -0.0522
     }
    ]
   },
   {
    "horizonte": 3,
-   "inicio": "2026-12-13",
-   "se": "SE 50/2026",
+   "inicio": "2026-12-20",
+   "se": "SE 51/2026",
    "risco": "Médio",
-   "incidencia": 42.6,
+   "incidencia": 46.3,
    "probabilidades": {
-    "Baixo": 0.147,
-    "Médio": 0.724,
-    "Alto": 0.129
+    "Baixo": 0.122,
+    "Médio": 0.7,
+    "Alto": 0.178
    },
    "confianca": "baixa",
    "fatores": [
     {
      "grupo": "casos",
-     "texto": "Cerca de 34 casos por 100 mil habitantes na última semana com dados",
+     "texto": "Cerca de 41 casos por 100 mil habitantes na última semana com dados",
      "efeito": "base"
-    },
-    {
-     "grupo": "epoca",
-     "texto": "Época do ano",
-     "efeito": "aumenta",
-     "shap": 0.1185
     },
     {
      "grupo": "temperatura",
      "texto": "Temperatura média de 22 °C nas últimas quatro semanas",
      "efeito": "reduz",
-     "shap": -0.0835
+     "shap": -0.1035
+    },
+    {
+     "grupo": "epoca",
+     "texto": "Época do ano",
+     "efeito": "aumenta",
+     "shap": 0.1024
     }
    ]
   }
  ],
  "historico": [
   {
-   "inicio": "2026-09-06",
-   "se": "SE 36/2026",
-   "casos": 262,
-   "incidencia": 11.0,
-   "risco": "Baixo",
-   "estimado": false
-  },
-  {
    "inicio": "2026-09-13",
    "se": "SE 37/2026",
-   "casos": 289,
-   "incidencia": 12.1,
+   "casos": 291,
+   "incidencia": 12.2,
    "risco": "Baixo",
    "estimado": false
   },
   {
    "inicio": "2026-09-20",
    "se": "SE 38/2026",
-   "casos": 283,
-   "incidencia": 11.8,
+   "casos": 281,
+   "incidencia": 11.7,
    "risco": "Baixo",
    "estimado": false
   },
   {
    "inicio": "2026-09-27",
    "se": "SE 39/2026",
-   "casos": 319,
-   "incidencia": 13.3,
+   "casos": 313,
+   "incidencia": 13.1,
    "risco": "Baixo",
    "estimado": false
   },
@@ -151,60 +143,68 @@
   {
    "inicio": "2026-10-11",
    "se": "SE 41/2026",
-   "casos": 352,
-   "incidencia": 14.7,
+   "casos": 349,
+   "incidencia": 14.6,
    "risco": "Baixo",
    "estimado": false
   },
   {
    "inicio": "2026-10-18",
    "se": "SE 42/2026",
-   "casos": 348,
-   "incidencia": 14.5,
+   "casos": 343,
+   "incidencia": 14.3,
    "risco": "Baixo",
-   "estimado": true
+   "estimado": false
   },
   {
    "inicio": "2026-10-25",
    "se": "SE 43/2026",
-   "casos": 359,
-   "incidencia": 15.0,
+   "casos": 353,
+   "incidencia": 14.8,
    "risco": "Baixo",
    "estimado": true
   },
   {
    "inicio": "2026-11-01",
    "se": "SE 44/2026",
-   "casos": 479,
-   "incidencia": 20.0,
+   "casos": 458,
+   "incidencia": 19.1,
    "risco": "Baixo",
    "estimado": true
   },
   {
    "inicio": "2026-11-08",
    "se": "SE 45/2026",
-   "casos": 538,
-   "incidencia": 22.5,
+   "casos": 490,
+   "incidencia": 20.5,
    "risco": "Baixo",
    "estimado": true
   },
   {
    "inicio": "2026-11-15",
    "se": "SE 46/2026",
-   "casos": 644,
-   "incidencia": 26.9,
-   "risco": "Médio",
+   "casos": 588,
+   "incidencia": 24.6,
+   "risco": "Baixo",
    "estimado": true
   },
   {
    "inicio": "2026-11-22",
    "se": "SE 47/2026",
-   "casos": 813,
-   "incidencia": 34.0,
+   "casos": 828,
+   "incidencia": 34.6,
+   "risco": "Médio",
+   "estimado": true
+  },
+  {
+   "inicio": "2026-11-29",
+   "se": "SE 48/2026",
+   "casos": 977,
+   "incidencia": 40.8,
    "risco": "Médio",
    "estimado": true
   }
  ],
  "origem": "reserva",
- "gerado_em": "2026-12-10T05:30:23+00:00"
+ "gerado_em": "2026-12-11T07:28:56+00:00"
 }

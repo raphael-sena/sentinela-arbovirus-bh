@@ -1,9 +1,9 @@
 {
-  "coletado_em": "2026-12-16T22:36:51+00:00",
+  "coletado_em": "2026-12-17T19:31:32+00:00",
   "arquivos": {
     "dengue.csv": "745bdfaec958c15ce91d2ebaef04b18c671262e30e8035f2bf17b7c4461bc559",
     "chikungunya.csv": "337b91b7baf5d60c2ef519bb2e4b7dd50c43e0d0fe4a2dad444ae9c1c383b09b",
     "zika.csv": "383a0a662772481b02ef4f1b6fc387e260a1df90627e262d1bbc9a8924029ce0",
-    "chuva.json": "7f8e1044afa53991f9d135ce2faec3ed40f209882337dbd96214180e9a441af4"
+    "chuva.json": "8fa210031b9bd617e6ae7c3392ffff4645eaeaf57a0e731c85cae3d8971c8ab8"
   }
 }

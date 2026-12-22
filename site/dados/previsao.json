@@ -3,119 +3,111 @@
  "nome": "Belo Horizonte",
  "fonte": "InfoDengue (casos e clima) e Open-Meteo (chuva)",
  "dado_mais_recente": {
-  "inicio": "2026-12-06",
-  "se": "SE 49/2026"
+  "inicio": "2026-12-13",
+  "se": "SE 50/2026"
  },
- "atualizado_em": "2026-12-17T19:31:32+00:00",
+ "atualizado_em": "2026-12-22T20:42:01+00:00",
  "versao_modelo": "2026.12.06-f3e8fd7",
- "versao_base": "745bdfa",
+ "versao_base": "b0284c6",
  "previsoes": [
   {
    "horizonte": 1,
-   "inicio": "2026-12-13",
-   "se": "SE 50/2026",
+   "inicio": "2026-12-20",
+   "se": "SE 51/2026",
    "risco": "Médio",
-   "incidencia": 41.4,
+   "incidencia": 40.4,
    "probabilidades": {
-    "Baixo": 0.122,
-    "Médio": 0.794,
-    "Alto": 0.083
+    "Baixo": 0.137,
+    "Médio": 0.786,
+    "Alto": 0.077
    },
    "confianca": "baixa",
    "fatores": [
     {
      "grupo": "casos",
-     "texto": "Cerca de 38 casos por 100 mil habitantes na última semana com dados",
+     "texto": "Cerca de 42 casos por 100 mil habitantes na última semana com dados",
      "efeito": "base"
     },
     {
-     "grupo": "umidade",
-     "texto": "Umidade média de 83% nas últimas quatro semanas",
-     "efeito": "aumenta",
-     "shap": 0.0531
+     "grupo": "epoca",
+     "texto": "Época do ano",
+     "efeito": "reduz",
+     "shap": -0.0454
     },
     {
-     "grupo": "chuva",
-     "texto": "266 mm de chuva nas últimas quatro semanas",
-     "efeito": "aumenta",
-     "shap": 0.034
+     "grupo": "temperatura",
+     "texto": "Temperatura média de 23 °C nas últimas quatro semanas",
+     "efeito": "reduz",
+     "shap": -0.0127
     }
    ]
   },
   {
    "horizonte": 2,
-   "inicio": "2026-12-20",
-   "se": "SE 51/2026",
-   "risco": "Médio",
-   "incidencia": 40.5,
-   "probabilidades": {
-    "Baixo": 0.16,
-    "Médio": 0.741,
-    "Alto": 0.1
-   },
-   "confianca": "baixa",
-   "fatores": [
-    {
-     "grupo": "casos",
-     "texto": "Cerca de 38 casos por 100 mil habitantes na última semana com dados",
-     "efeito": "base"
-    },
-    {
-     "grupo": "temperatura",
-     "texto": "Temperatura média de 22 °C nas últimas quatro semanas",
-     "efeito": "reduz",
-     "shap": -0.0573
-    },
-    {
-     "grupo": "epoca",
-     "texto": "Época do ano",
-     "efeito": "aumenta",
-     "shap": 0.0309
-    }
-   ]
-  },
-  {
-   "horizonte": 3,
    "inicio": "2026-12-27",
    "se": "SE 52/2026",
    "risco": "Médio",
-   "incidencia": 45.9,
+   "incidencia": 47.7,
    "probabilidades": {
-    "Baixo": 0.126,
-    "Médio": 0.7,
+    "Baixo": 0.093,
+    "Médio": 0.733,
     "Alto": 0.174
    },
    "confianca": "baixa",
    "fatores": [
     {
      "grupo": "casos",
-     "texto": "Cerca de 38 casos por 100 mil habitantes na última semana com dados",
+     "texto": "Cerca de 42 casos por 100 mil habitantes na última semana com dados",
      "efeito": "base"
     },
     {
      "grupo": "epoca",
      "texto": "Época do ano",
      "efeito": "aumenta",
-     "shap": 0.1613
+     "shap": 0.1335
     },
     {
      "grupo": "temperatura",
-     "texto": "Temperatura média de 22 °C nas últimas quatro semanas",
+     "texto": "Temperatura média de 23 °C nas últimas quatro semanas",
      "efeito": "reduz",
-     "shap": -0.0869
+     "shap": -0.0567
+    }
+   ]
+  },
+  {
+   "horizonte": 3,
+   "inicio": "2027-01-03",
+   "se": "SE 01/2027",
+   "risco": "Médio",
+   "incidencia": 72.6,
+   "probabilidades": {
+    "Baixo": 0.022,
+    "Médio": 0.502,
+    "Alto": 0.476
+   },
+   "confianca": "baixa",
+   "fatores": [
+    {
+     "grupo": "casos",
+     "texto": "Cerca de 42 casos por 100 mil habitantes na última semana com dados",
+     "efeito": "base"
+    },
+    {
+     "grupo": "epoca",
+     "texto": "Época do ano",
+     "efeito": "aumenta",
+     "shap": 0.5334
+    },
+    {
+     "grupo": "temperatura",
+     "texto": "Temperatura média de 23 °C nas últimas quatro semanas",
+     "efeito": "reduz",
+     "shap": -0.0585
     }
    ]
   }
  ],
  "historico": [
-  {
-   "inicio": "2026-09-20",
-   "se": "SE 38/2026",
-   "casos": 282,
-   "incidencia": 11.8,
-   "risco": "Baixo",
-   "estimado": false
-  },
   {
    "inicio": "2026-09-27",
    "se": "SE 39/2026",
@@ -162,7 +154,7 @@
    "casos": 437,
    "incidencia": 18.3,
    "risco": "Baixo",
-   "estimado": true
+   "estimado": false
   },
   {
    "inicio": "2026-11-08",
@@ -203,8 +195,16 @@
    "incidencia": 37.8,
    "risco": "Médio",
    "estimado": true
+  },
+  {
+   "inicio": "2026-12-13",
+   "se": "SE 50/2026",
+   "casos": 1014,
+   "incidencia": 42.4,
+   "risco": "Médio",
+   "estimado": true
   }
  ],
  "origem": "reserva",
- "gerado_em": "2026-12-17T19:31:32+00:00"
+ "gerado_em": "2026-12-22T20:42:01+00:00"
 }

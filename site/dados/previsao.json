@@ -6,20 +6,20 @@
   "inicio": "2026-12-13",
   "se": "SE 50/2026"
  },
- "atualizado_em": "2026-12-22T20:42:01+00:00",
+ "atualizado_em": "2026-12-23T20:28:56+00:00",
  "versao_modelo": "2026.12.06-f3e8fd7",
- "versao_base": "b0284c6",
+ "versao_base": "62d66b7",
  "previsoes": [
   {
    "horizonte": 1,
    "inicio": "2026-12-20",
    "se": "SE 51/2026",
    "risco": "Médio",
-   "incidencia": 40.4,
+   "incidencia": 40.2,
    "probabilidades": {
-    "Baixo": 0.137,
-    "Médio": 0.786,
-    "Alto": 0.077
+    "Baixo": 0.14,
+    "Médio": 0.785,
+    "Alto": 0.075
    },
    "confianca": "baixa",
    "fatores": [
@@ -38,7 +38,7 @@
      "grupo": "temperatura",
      "texto": "Temperatura média de 23 °C nas últimas quatro semanas",
      "efeito": "reduz",
-     "shap": -0.0127
+     "shap": -0.0228
     }
    ]
   },
@@ -47,11 +47,11 @@
    "inicio": "2026-12-27",
    "se": "SE 52/2026",
    "risco": "Médio",
-   "incidencia": 47.7,
+   "incidencia": 48.6,
    "probabilidades": {
-    "Baixo": 0.093,
-    "Médio": 0.733,
-    "Alto": 0.174
+    "Baixo": 0.087,
+    "Médio": 0.729,
+    "Alto": 0.184
    },
    "confianca": "baixa",
    "fatores": [
@@ -64,13 +64,13 @@
      "grupo": "epoca",
      "texto": "Época do ano",
      "efeito": "aumenta",
-     "shap": 0.1335
+     "shap": 0.1384
     },
     {
      "grupo": "temperatura",
      "texto": "Temperatura média de 23 °C nas últimas quatro semanas",
      "efeito": "reduz",
-     "shap": -0.0567
+     "shap": -0.0475
     }
    ]
   },
@@ -79,11 +79,11 @@
    "inicio": "2027-01-03",
    "se": "SE 01/2027",
    "risco": "Médio",
-   "incidencia": 72.6,
+   "incidencia": 71.4,
    "probabilidades": {
-    "Baixo": 0.022,
-    "Médio": 0.502,
-    "Alto": 0.476
+    "Baixo": 0.024,
+    "Médio": 0.514,
+    "Alto": 0.462
    },
    "confianca": "baixa",
    "fatores": [
@@ -102,7 +102,7 @@
      "grupo": "temperatura",
      "texto": "Temperatura média de 23 °C nas últimas quatro semanas",
      "efeito": "reduz",
-     "shap": -0.0585
+     "shap": -0.0682
     }
    ]
   }
@@ -111,88 +111,88 @@
   {
    "inicio": "2026-09-27",
    "se": "SE 39/2026",
-   "casos": 313,
-   "incidencia": 13.1,
+   "casos": 317,
+   "incidencia": 13.2,
    "risco": "Baixo",
    "estimado": false
   },
   {
    "inicio": "2026-10-04",
    "se": "SE 40/2026",
-   "casos": 258,
-   "incidencia": 10.8,
+   "casos": 260,
+   "incidencia": 10.9,
    "risco": "Baixo",
    "estimado": false
   },
   {
    "inicio": "2026-10-11",
    "se": "SE 41/2026",
-   "casos": 352,
-   "incidencia": 14.7,
+   "casos": 358,
+   "incidencia": 15.0,
    "risco": "Baixo",
    "estimado": false
   },
   {
    "inicio": "2026-10-18",
    "se": "SE 42/2026",
-   "casos": 344,
-   "incidencia": 14.4,
+   "casos": 342,
+   "incidencia": 14.3,
    "risco": "Baixo",
    "estimado": false
   },
   {
    "inicio": "2026-10-25",
    "se": "SE 43/2026",
-   "casos": 339,
-   "incidencia": 14.2,
+   "casos": 335,
+   "incidencia": 14.0,
    "risco": "Baixo",
    "estimado": false
   },
   {
    "inicio": "2026-11-01",
    "se": "SE 44/2026",
-   "casos": 437,
-   "incidencia": 18.3,
+   "casos": 449,
+   "incidencia": 18.8,
    "risco": "Baixo",
    "estimado": false
   },
   {
    "inicio": "2026-11-08",
    "se": "SE 45/2026",
-   "casos": 442,
-   "incidencia": 18.5,
+   "casos": 446,
+   "incidencia": 18.6,
    "risco": "Baixo",
    "estimado": true
   },
   {
    "inicio": "2026-11-15",
    "se": "SE 46/2026",
-   "casos": 505,
-   "incidencia": 21.1,
+   "casos": 512,
+   "incidencia": 21.4,
    "risco": "Baixo",
    "estimado": true
   },
   {
    "inicio": "2026-11-22",
    "se": "SE 47/2026",
-   "casos": 703,
-   "incidencia": 29.4,
+   "casos": 708,
+   "incidencia": 29.6,
    "risco": "Médio",
    "estimado": true
   },
   {
    "inicio": "2026-11-29",
    "se": "SE 48/2026",
-   "casos": 768,
-   "incidencia": 32.1,
+   "casos": 778,
+   "incidencia": 32.5,
    "risco": "Médio",
    "estimado": true
   },
   {
    "inicio": "2026-12-06",
    "se": "SE 49/2026",
-   "casos": 905,
-   "incidencia": 37.8,
+   "casos": 890,
+   "incidencia": 37.2,
    "risco": "Médio",
    "estimado": true
   },
@@ -206,5 +206,5 @@
   }
  ],
  "origem": "reserva",
- "gerado_em": "2026-12-22T20:42:01+00:00"
+ "gerado_em": "2026-12-23T20:28:56+00:00"
 }

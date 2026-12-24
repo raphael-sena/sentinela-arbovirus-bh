@@ -6,7 +6,7 @@
   "inicio": "2026-12-13",
   "se": "SE 50/2026"
  },
- "atualizado_em": "2026-12-23T20:28:56+00:00",
+ "atualizado_em": "2026-12-24T20:38:28+00:00",
  "versao_modelo": "2026.12.06-f3e8fd7",
  "versao_base": "62d66b7",
  "previsoes": [
@@ -206,5 +206,5 @@
   }
  ],
  "origem": "reserva",
- "gerado_em": "2026-12-23T20:28:56+00:00"
+ "gerado_em": "2026-12-24T20:38:28+00:00"
 }
